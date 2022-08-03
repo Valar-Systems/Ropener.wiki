@@ -47,6 +47,9 @@ Install Guide
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/tighten-string.JPG" width="800">
 
+Center both carriages
+
+Watch this quick video on [YouTube](https://youtu.be/8iOlWKWG_TY)
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/power-attach.JPG" width="800">
 
