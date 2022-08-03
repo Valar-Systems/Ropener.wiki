@@ -1,7 +1,7 @@
 Install Guide
 
 
-<img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/double-pulley-string.JPG" width="600">
+<img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/double-pulley-string.JPG" width="800">
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/left-carriage-pass.JPG" width="600">
 
