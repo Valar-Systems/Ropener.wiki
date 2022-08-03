@@ -34,7 +34,7 @@ Install Guide
 
 
 
-<img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/cover-wire.JPG" width="800">
+
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/motor-unclamp.JPG" width="800">
 
@@ -57,6 +57,7 @@ Install Guide
 
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/slide-cover.JPG" width="800">
+<img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/cover-wire.JPG" width="800">
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/slide-right-cover.JPG" width="800">
 
 
