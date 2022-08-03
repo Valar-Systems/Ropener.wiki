@@ -16,10 +16,9 @@ Install Guide
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/right-carriage-pass-2.JPG" width="800">
 
+<img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/single-pulley-string.JPG" width="800">
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/left-carriage-pass.JPG" width="800">
-
-<img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/single-pulley-string.JPG" width="800">
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/right-carriage-screw-2.JPG" width="800">
 
