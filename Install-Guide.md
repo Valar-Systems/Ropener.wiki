@@ -1,5 +1,6 @@
 Install Guide
 
+Use a zip tie and connect the double pulley to the RIGHT side curtain rod wall mount.
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/double-pulley.JPG" width="800">
 
 <img src="https://github.com/Valar-Systems/MorningRope/blob/main/media/build-guide/right-carriage-1.JPG" width="800">
