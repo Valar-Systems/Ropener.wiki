@@ -16,6 +16,7 @@ If you have grommet curtains, I highly recommend purchasing [curtain glide tape]
 1. Print [build guide](https://canva.link/tmpoyau5pfkddx3)
 1. Video [Build Guide](https://www.youtube.com/watch?v=uowt6jLxNso)
 1. Video [Installation Guide](https://www.youtube.com/watch?v=p8078ezLZHw)
+1. ESPHome Setup Guide (coming soon)
 
 ### Firmware
 
