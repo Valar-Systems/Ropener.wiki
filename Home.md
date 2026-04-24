@@ -30,3 +30,7 @@ Do not change any of the values (such as distance, speed, or **anything**). The 
 Under Configuration settings in Home Assistant, change the Centimeters parameter to the distance your curtain needs to open.
 
 Additionally, you can change the motor direction, acceleration, speed, current (IRUN), and StallGuard values.
+
+#### Apple Home, Google Home, Alexa, Smartthings, and more.
+
+You can easily add this device to any existing ecosystem using the [Matterbridge app](https://github.com/Luligu/matterbridge) in Home Assistant.
