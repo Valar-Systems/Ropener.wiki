@@ -13,7 +13,7 @@ If you have grommet curtains, I highly recommend purchasing [curtain glide tape]
 
 ### Build guides
 
-1. Print [build guide] (https://canva.link/tmpoyau5pfkddx3)
+1. Print [build guide](https://canva.link/tmpoyau5pfkddx3)
 1. Video [Build Guide](https://www.youtube.com/watch?v=uowt6jLxNso)
 1. Video [Installation Guide](https://www.youtube.com/watch?v=p8078ezLZHw)
 
