@@ -1,5 +1,7 @@
 # ESPHome YAML
 
+At this time, only ESPHome is supported through Home Assistant. Technically, ESPHome does not require Home Assistant and the Ropener should be able to have ESPHome running without Home Assistant. However, the current YAML requires Home Assistant. Future releases may break this connection for those who don't want to use Home Assistant.
+
 #### Warning:
 ***Do not use StallGuard*** unless you set it up correctly. StallGuard is finicky and requires exact parameters. I am working on creating preset settings that should fix this, but for now, do not use it. It is also not required for this device to work properly.
 
