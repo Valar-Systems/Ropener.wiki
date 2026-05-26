@@ -1,3 +1,5 @@
+This page includes the instructions to build and assemble the Ropener.
+
 ### Tools required
 1. Phillips screwdriver **#1** size
 2. Hex driver (allen wrench) 2 mm
