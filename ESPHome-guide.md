@@ -1,5 +1,3 @@
-# ESPHome YAML
-
 At this time, only ESPHome is supported through Home Assistant. Technically, ESPHome does not require Home Assistant and the Ropener should be able to have ESPHome running without Home Assistant. However, the current YAML requires Home Assistant. Future releases may break this connection for those who don't want to use Home Assistant.
 
 #### Warning:
