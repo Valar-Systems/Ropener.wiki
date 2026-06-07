@@ -2,3 +2,4 @@
 * [[Build Guide]]
 * [[Installation Guide]]
 * [[ESPHome Guide]]
+* [[User Guide]]
