@@ -2,3 +2,4 @@
 * [[Build Guide]]
 * [[Installation Guide]]
 * [[User Guide]]
+* [[Bill of Materials]]
