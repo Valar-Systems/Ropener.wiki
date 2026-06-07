@@ -14,7 +14,6 @@
 - [📋 Bill of Materials](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md)
 
 **Firmware & Use**
-- [⚙️ ESPHome Guide](ESPHome-guide)
 - [📖 User Guide](User-Guide)
 
 ---
