@@ -21,7 +21,7 @@ Control it from its built-in web page, the on-device buttons, or your smart home
 | **1** | Get the parts — buy a kit or 3D-print the plastics. | [🛒 Kit](https://valarsystems.com/products/ropener) · [📋 BOM](https://github.com/Valar-Systems/Ropener/blob/main/docs/BOM-V2.0.md) |
 | **2** | Build it (~20 min). | [🔧 Build Guide](Build-Guide) |
 | **3** | Install it on your curtains. | [🪟 Installation Guide](Installation-Guide) |
-| **4** | Flash & configure the firmware. | [⚙️ ESPHome Guide](ESPHome-guide) |
+| **4** | Flash & configure the firmware. | [⚙️ ESPHome Guide](Firmware-Guide) |
 | **5** | Use it every day. | [📖 User Guide](User-Guide) |
 
 > 💬 Having trouble? [Open an issue](https://github.com/Valar-Systems/Ropener/issues) or improve this wiki.
