@@ -34,7 +34,7 @@ Control it from its built-in web page, the on-device buttons, or your smart home
 - **📶 Wi-Fi built in** — control from any browser at `http://ropener-XXXXXX.local`, no cloud needed.
 - **🏠 Smart-home ready** — Home Assistant via ESPHome; Alexa, Apple & Google via Matterbridge.
 - **⏰ Scheduling** — set daily open/close times, or any position in between.
-- **🛠️ Easy install** — command strips mean no holes in the wall.
+- **🛠️ Easy install** — foam mounting squares mean no holes in the wall.
 
 ---
 
